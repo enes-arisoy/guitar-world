@@ -1,0 +1,77 @@
+.card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    font-size: 2rem;
+    color: $color-white-transparent;
+    margin-top: 5rem;
+    gap: 2rem;
+
+    @include responsive(tab-land) {
+        flex-wrap: wrap;
+    } 
+
+    &_item {
+        padding: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 40rem;
+        height: 25rem;
+        border-radius: $button-border-radius;
+        cursor: pointer;
+
+        @include responsive(tab-land) {
+            margin: 2rem;
+        }
+
+        @include responsive(phone) {
+            flex-basis: 75% !important;
+        }
+
+        &:hover {
+            transform: translateY(.5rem) scale(1.05);
+            color: $color-white;
+        }
+
+        &-1 {
+            background-color: $color-accent;
+        }
+
+        &-2 {
+            background-color: $color-secondary-light;
+        }
+
+        &-3 {
+            background-color: $color-secondary;
+        }
+
+        &-4 {
+            background-color: $color-primary-light;
+        }
+    }
+
+    &_header {
+        display: block;
+        width: 100%;
+        margin-bottom: 1rem;
+        font-size: 3rem;
+
+    }
+
+    &_description {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        height: 100%;
+        margin-top: 3rem;
+
+    }
+
+    &_icon {
+        font-size: 10rem;
+        margin-right: 3rem;
+    }
+
+}
